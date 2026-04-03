@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-duck-bg text-duck-ink antialiased;
+  background-image:
+    radial-gradient(circle at top, rgba(118, 247, 56, 0.12), transparent 28%),
+    radial-gradient(circle at 85% 10%, rgba(255, 157, 30, 0.14), transparent 18%),
+    linear-gradient(180deg, #07110A 0%, #09140B 45%, #050805 100%);
+}
+
+.pixel-corners {
+  clip-path: polygon(
+    0 10px,
+    10px 10px,
+    10px 0,
+    calc(100% - 10px) 0,
+    calc(100% - 10px) 10px,
+    100% 10px,
+    100% calc(100% - 10px),
+    calc(100% - 10px) calc(100% - 10px),
+    calc(100% - 10px) 100%,
+    10px 100%,
+    10px calc(100% - 10px),
+    0 calc(100% - 10px)
+  );
+}
+
+.readme-copy {
+  @apply max-w-none text-sm leading-7 text-duck-mute;
+}
+
+.readme-copy h1,
+.readme-copy h2,
+.readme-copy h3,
+.readme-copy h4 {
+  @apply font-black tracking-tight text-duck-ink;
+}
+
+.readme-copy h1 {
+  @apply text-3xl md:text-4xl;
+}
+
+.readme-copy h2 {
+  @apply mt-10 text-2xl md:text-3xl;
+}
+
+.readme-copy h3 {
+  @apply mt-8 text-xl md:text-2xl;
+}
+
+.readme-copy p {
+  @apply my-4;
+}
+
+.readme-copy ul {
+  @apply my-4 list-disc space-y-2 pl-6;
+}
+
+.readme-copy ol {
+  @apply my-4 list-decimal space-y-2 pl-6;
+}
+
+.readme-copy li {
+  @apply text-duck-mute;
+}
+
+.readme-copy a {
+  @apply text-duck-green underline decoration-duck-line underline-offset-4 transition hover:text-duck-orangeSoft;
+}
+
+.readme-copy strong {
+  @apply font-semibold text-duck-greenSoft;
+}
+
+.readme-copy hr {
+  @apply my-8 border-duck-line;
+}
+
+.readme-copy :not(pre) > code {
+  @apply rounded-md border border-duck-line bg-black/40 px-1.5 py-0.5 text-duck-orangeSoft;
+}
+
+.readme-copy pre {
+  @apply my-5 overflow-x-auto rounded-2xl border border-duck-line bg-black/40 p-4 text-sm leading-6 text-duck-greenSoft;
+}
+
+.readme-copy pre code {
+  @apply border-0 bg-transparent p-0 text-inherit;
+}
