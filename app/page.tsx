@@ -162,7 +162,7 @@ export default function HomePage() {
               <p className="text-xs uppercase tracking-[0.3em] text-duck-mute">First OP_RETURN message</p>
               <p className="mt-4 text-lg leading-8 text-white">
                 <span className="rounded-md border border-duck-orange/30 bg-duck-orange/10 px-2 py-1 text-duck-orangeSoft">
-                  Paste the verified first OP_RETURN message here
+                  DuckDuckCoin 2026 revival - OG 2012 chain mined from genesis.
                 </span>
               </p>
             </div>
